@@ -1,5 +1,7 @@
 # freight-invoice-auditor
 
+[![ci](https://github.com/andrew-myers-collab/freight-invoice-auditor/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/freight-invoice-auditor/actions/workflows/ci.yml)
+
 Parcel carrier invoices contain duplicate bills, billed weights and zones that differ from what was shipped, and accessorial charges with no cause. A manual check of thousands of lines misses most of them. This tool compares each invoice line with the rated shipment and a rate table, labels each difference with a check ID, and writes a claim list with the amount to recover. It lists differences between the bill and the rate table you supply. It does not state that any amount is owed.
 
 ## Quick start
