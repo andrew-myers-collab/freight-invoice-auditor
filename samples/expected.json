@@ -1,0 +1,18 @@
+{
+  "claim_lines": 16,
+  "claim_total": "152.27",
+  "counts": {
+    "FIA001": 2,
+    "FIA002": 1,
+    "FIA003": 4,
+    "FIA004": 3,
+    "FIA005": 1,
+    "FIA006": 1,
+    "FIA007": 3,
+    "FIA008": 1,
+    "FIA009": 1,
+    "FIA010": 1,
+    "FIA011": 1
+  },
+  "lines_read": 363
+}
